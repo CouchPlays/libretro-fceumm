@@ -1421,6 +1421,9 @@ SFORMAT FCEUSND_STATEINFO[] = {
 	{ &EnvUnits[0].decvolume, 1, "E0DV" },
 	{ &EnvUnits[1].decvolume, 1, "E1DV" },
 	{ &EnvUnits[2].decvolume, 1, "E2DV" },
+	{ &EnvUnits[0].reloaddec, 4 | FCEUSTATE_RLSB, "E0RL" },
+	{ &EnvUnits[1].reloaddec, 4 | FCEUSTATE_RLSB, "E1RL" },
+	{ &EnvUnits[2].reloaddec, 4 | FCEUSTATE_RLSB, "E2RL" },
 
 	{ &lengthcount[0], 4 | FCEUSTATE_RLSB, "LEN0" },
 	{ &lengthcount[1], 4 | FCEUSTATE_RLSB, "LEN1" },
@@ -1430,6 +1433,7 @@ SFORMAT FCEUSND_STATEINFO[] = {
 	{ &curfreq[0], 4 | FCEUSTATE_RLSB, "CRF1" },
 	{ &curfreq[1], 4 | FCEUSTATE_RLSB, "CRF2" },
 	{ SweepCount, 2, "SWCT" },
+	{ sweepReload, 2, "SWRL" },
 
 	{ &SIRQStat, 1, "SIRQ" },
 

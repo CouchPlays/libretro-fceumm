@@ -18,6 +18,11 @@
  * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
  */
 
+/* Changed by Couch Plays (https://github.com/couchplays/libretro-fceumm, branch couchplays) on 2026-12-04, in our
+ * build since release 1.24 (this notice added 2026-12-11): FCEUSND_STATEINFO also saves the square channels' sweep
+ * reload flags ("SWRL") and the envelope start flags ("E0RL".."E2RL"), so a loaded state carries them.
+ * Our change is distributed under the GNU GPL version 2 or (at your option) any later version, like this file. */
+
 #include <stdlib.h>
 
 #include <string.h>
